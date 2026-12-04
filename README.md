@@ -19,3 +19,8 @@
 3. 看到服务启动提示后，在浏览器中打开以下地址即可进入小镇（使用期间请保持命令行窗口开启，按 `Ctrl + C` 停止服务）：
    ```text
    [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
+
+![春日地图](screenshots/spring.jpg)
+![夏季地图](screenshots/summer.jpg)
+![秋季地图](screenshots/autumn.jpg)
+![冬季地图](screenshots/winter.jpg)
