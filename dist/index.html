@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#254b3d">
+  <meta name="description" content="走进像素小镇，在音乐会、集市和拍卖中亲手探索博弈论与纳什均衡。">
+  <title>求实知奕 · Game Theory</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./window-theme.css">
+</head>
+<body>
+  <a class="skip" href="#village">进入小镇地图</a>
+  <header class="topbar">
+    <button class="brand" id="home" aria-label="回到小镇地图"><span class="brand-mark" aria-hidden="true">✦</span><span>求实知奕<small>Game Theory</small></span></button>
+    <div class="season"><span class="sun" aria-hidden="true">☀</span><span id="season-title">春季</span></div>
+    <div class="header-actions"><button class="outline" id="journal-button">学习手记 <span id="progress-count">0 / 25</span></button><button class="icon-button" id="help-button" aria-label="玩法说明">?</button></div>
+  </header>
+  <main class="game-shell">
+    <aside class="sidebar" aria-label="章节目录">
+      <div class="sidebar-title"><span class="book-icon" aria-hidden="true">▤</span><div><h1>小镇探索手册</h1><p>沿着小路，学会策略思考</p></div></div>
+      <div class="course-progress"><div><span>旅程进度</span><b id="progress-percent">0%</b></div><div class="progress-track"><span id="progress-fill"></span></div><div class="progress-reset-row" id="sidebar-reset-box"></div></div>
+      <nav id="course-nav"></nav>
+    </aside>
+    <section class="village" id="village" aria-label="可交互的小镇课程地图" tabindex="-1">
+      <div class="map-switcher" id="map-switcher" role="tablist" aria-label="四季地图切换"></div>
+      <div class="map-viewport">
+        <div class="map-scene" id="map-scene">
+          <img class="map-background" id="map-background" src="./assets/village.png" width="1672" height="941" alt="" draggable="false">
+          <div class="map-shade"></div>
+          <div class="map-pins" id="map-pins"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog id="lesson-dialog" class="lesson-dialog" aria-labelledby="lesson-title"><div class="lesson-shell"><header class="lesson-header"><div><span class="eyebrow" id="lesson-chapter"></span><h2 id="lesson-title"></h2><p id="lesson-english"></p></div><button class="close-button" data-close aria-label="关闭课程，返回地图">×</button></header><div class="lesson-body" id="lesson-body"></div><footer class="lesson-footer"><span id="lesson-status" role="status"></span><div><button class="outline" id="back-button">上一节</button><button class="primary" id="next-button">下一节</button></div></footer></div></dialog>
+  <dialog id="journal-dialog" class="small-dialog" aria-labelledby="journal-title"><header class="lesson-header"><div><span class="eyebrow">我的旅程</span><h2 id="journal-title">学习手记</h2></div><button class="close-button" data-close aria-label="关闭手记">×</button></header><div class="lesson-body" id="journal-body"></div></dialog>
+  <dialog id="help-dialog" class="small-dialog" aria-labelledby="help-title"><header class="lesson-header"><div><span class="eyebrow">小镇公告栏</span><h2 id="help-title">玩法说明</h2></div><button class="close-button" data-close aria-label="关闭公告栏">×</button></header><div class="lesson-body" id="help-body"></div></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

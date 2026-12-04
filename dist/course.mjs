@@ -6,7 +6,7 @@ export const maps = [
     id: 'spring',
     season: '春',
     label: '春',
-    seasonHeader: '春日',
+    seasonHeader: '春季',
     seasonSubtitle: '',
     image: './assets/village.png',
     width: 1672,
